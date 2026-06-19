@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your trusted local ration shop in Hazaribagh for daily household essentials, premium rice, pulses, and everyday groceries.">
+    <meta name="author" content="Agarwal General Store">
+    <meta property="og:title" content="Agarwal General Store">
+    <meta property="og:description" content="Order your daily groceries and premium rations online. Fast pickup and digital payments accepted!">
+    <meta property="og:image" content="#">
+    <meta property="og:type" content="website">
+    <title>Agarwal General Store | Staff Login</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./images/store-logo.webp">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="./images/store-logo.webp" alt="Logo" class="logo-img">
+            <span class="logo-text">Agarwal General Store</span>
+        </a>
+        <nav class="nav-bar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="products.html" class="nav-link">Shop Products</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About us</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="login-hero-section">
+            <div class="login-header">
+                <h1 class="section-title">Staff Portal</h1>
+                <p class="section-subtitle">Secure access for Agarwal General Store employees.</p>
+            </div>
+        </section>
+
+        <section id="login-form-section">
+            <div class="login-container">
+                <h2 class="login-heading">Sign In</h2>
+                
+                <form action="#" class="login-form">
+                    
+                    <div class="form-group">
+                        <label for="role" class="form-label">Select User Role</label>
+                        <select id="role" class="form-input" required>
+                            <option value="" disabled selected>Choose your role...</option>
+                            <option value="founder">Founder</option>
+                            <option value="manager">Manager</option>
+                            <option value="cashier">Cashier</option>
+                            <option value="staff">Staff</option>
+                            <option value="superadmin" class="superadmin-opt">SUPERADMIN (Dev Mode)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username" class="form-label">Username</label>
+                        <input type="text" id="username" class="form-input" placeholder="Enter your username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" id="password" class="form-input" placeholder="Enter your password" required>
+                    </div>
+
+                    <div class="form-options">
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="form-submit login-btn">Secure Login</button>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-copyright">© 2026 Agarwal General Store. All rights reserved.</p>
+        <div class="footer-payments">
+            <span class="payment-text">100% Secure Digital Payments Accepted:</span><br>
+            <img src="./images/payment-method.webp" alt="UPI, GPay, PhonePe Accepted" class="payment-img">
+        </div>
+    </footer>
+</body>
+
+</html>

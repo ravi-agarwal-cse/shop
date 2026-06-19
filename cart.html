@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your trusted local ration shop in Hazaribagh for daily household essentials, premium rice, pulses, and everyday groceries.">
+    <meta name="author" content="Agarwal General Store">
+    <meta property="og:title" content="Agarwal General Store">
+    <meta property="og:description" content="Order your daily groceries and premium rations online. Fast pickup and digital payments accepted!">
+    <meta property="og:image" content="#">
+    <meta property="og:type" content="website">
+    <title>Agarwal General Store | Shopping Cart</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./images/store-logo.webp">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="./images/store-logo.webp" alt="Logo" class="logo-img">
+            <span class="logo-text">Agarwal General Store</span>
+        </a>
+        <nav class="nav-bar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="products.html" class="nav-link">Shop Products</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About us</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cart-hero-section">
+            <div class="cart-header">
+                <h1 class="section-title">Your Shopping Cart</h1>
+                <p class="section-subtitle">Review your items and proceed to checkout.</p>
+            </div>
+        </section>
+
+        <section id="cart-content-section">
+            <div class="cart-grid">
+                
+                <div class="cart-items-container">
+                    
+                    <div class="cart-item-card">
+                        <img src="./images/premium-basmati.webp" alt="Premium Basmati Rice" class="cart-item-img">
+                        <div class="cart-item-info">
+                            <h3 class="cart-item-title">Premium Basmati Rice</h3>
+                            <p class="cart-item-price">₹120 <span class="price-unit">/ kg</span></p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="qty-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" class="qty-input" value="2" min="1" readonly>
+                                <button class="qty-btn">+</button>
+                            </div>
+                            <p class="cart-item-total">₹240</p>
+                            <button class="remove-btn">🗑️</button>
+                        </div>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <img src="./images/toor-dal.webp" alt="Fresh Toor Dal" class="cart-item-img">
+                        <div class="cart-item-info">
+                            <h3 class="cart-item-title">Fresh Toor Dal</h3>
+                            <p class="cart-item-price">₹160 <span class="price-unit">/ kg</span></p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="qty-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" readonly>
+                                <button class="qty-btn">+</button>
+                            </div>
+                            <p class="cart-item-total">₹160</p>
+                            <button class="remove-btn">🗑️</button>
+                        </div>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <img src="./images/mustard-oil.webp" alt="Mustard Oil (1L)" class="cart-item-img">
+                        <div class="cart-item-info">
+                            <h3 class="cart-item-title">Mustard Oil (1L)</h3>
+                            <p class="cart-item-price">₹145 <span class="price-unit">/ Liter</span></p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="qty-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" class="qty-input" value="2" min="1" readonly>
+                                <button class="qty-btn">+</button>
+                            </div>
+                            <p class="cart-item-total">₹290</p>
+                            <button class="remove-btn">🗑️</button>
+                        </div>
+                    </div>
+
+                    <div class="cart-item-card">
+                        <img src="./images/tata-salt.webp" alt="Tata Salt" class="cart-item-img">
+                        <div class="cart-item-info">
+                            <h3 class="cart-item-title">Tata Salt (1kg)</h3>
+                            <p class="cart-item-price">₹25 <span class="price-unit">/ kg</span></p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="qty-selector">
+                                <button class="qty-btn">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" readonly>
+                                <button class="qty-btn">+</button>
+                            </div>
+                            <p class="cart-item-total">₹25</p>
+                            <button class="remove-btn">🗑️</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="order-summary-container">
+                    <h2 class="summary-heading">Order Summary</h2>
+                    
+                    <div class="summary-breakdown">
+                        <div class="summary-row">
+                            <span class="summary-label">Item Price</span>
+                            <span class="summary-value">₹715</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Tax (GST)</span>
+                            <span class="summary-value">₹35</span>
+                        </div>
+                        <div class="summary-row discount-row">
+                            <span class="summary-label">Discount (Store Promo)</span>
+                            <span class="summary-value">-₹50</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span class="summary-label">Total Charges</span>
+                            <span class="summary-value total-price">₹700</span>
+                        </div>
+                    </div>
+
+                    <div class="payment-section">
+                        <h3 class="payment-heading">Select Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="radio-label">
+                                <input type="radio" name="payment_method" value="online" checked>
+                                <span class="radio-custom"></span>
+                                Online Payment (UPI/Card/INB/NEFT/RTGS)
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="payment_method" value="shop">
+                                <span class="radio-custom"></span>
+                                Payment at Shop (CASH/CARD/UPI)
+                            </label>
+                        </div>
+                    </div>
+
+                    <a href="./order.html" class="checkout-btn">Proceed to Checkout</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-copyright">© 2026 Agarwal General Store. All rights reserved.</p>
+        <div class="footer-payments">
+            <span class="payment-text">100% Secure Digital Payments Accepted:</span><br>
+            <img src="./images/payment-method.webp" alt="UPI, GPay, PhonePe Accepted" class="payment-img">
+        </div>
+    </footer>
+</body>
+
+</html>

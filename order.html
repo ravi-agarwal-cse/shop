@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your trusted local ration shop in Hazaribagh for daily household essentials, premium rice, pulses, and everyday groceries.">
+    <meta name="author" content="Agarwal General Store">
+    <meta property="og:title" content="Agarwal General Store">
+    <meta property="og:description" content="Order your daily groceries and premium rations online. Fast pickup and digital payments accepted!">
+    <meta property="og:image" content="#">
+    <meta property="og:type" content="website">
+    <title>Agarwal General Store | Checkout</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./images/store-logo.webp">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="./images/store-logo.webp" alt="Logo" class="logo-img">
+            <span class="logo-text">Agarwal General Store</span>
+        </a>
+        <nav class="nav-bar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="products.html" class="nav-link">Shop Products</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About us</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="order-hero-section">
+            <div class="order-header">
+                <h1 class="section-title">Checkout</h1>
+                <p class="section-subtitle">Please provide your details to finalize and complete your order.</p>
+            </div>
+        </section>
+
+        <section id="order-details-section">
+            <div class="order-grid">
+                
+                <div class="checkout-form-container">
+                    <h2 class="order-heading">Customer Information</h2>
+                    
+                    <form action="#" class="checkout-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cust-name" class="form-label">Full Name *</label>
+                                <input type="text" id="cust-name" class="form-input" placeholder="e.g. Rahul Kumar" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-email" class="form-label">Email Address *</label>
+                                <input type="email" id="cust-email" class="form-input" placeholder="rahul@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cust-mobile" class="form-label">Mobile Number *</label>
+                                <input type="tel" id="cust-mobile" class="form-input" placeholder="10-digit mobile number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-alt-mobile" class="form-label">Alternate Mobile Number</label>
+                                <input type="tel" id="cust-alt-mobile" class="form-input" placeholder="Optional contact number">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="fulfillment-type" class="form-label">Fulfillment Option *</label>
+                            <select id="fulfillment-type" class="form-input" required>
+                                <option value="pickup">Store Pickup (Ready in 2 Hours)</option>
+                                <option value="delivery">Local Home Delivery (Hazaribagh town only)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-address" class="form-label">Delivery Address (Optional)</label>
+                            <textarea id="cust-address" class="form-input form-textarea" rows="3" placeholder="Enter your full street address if choosing Home Delivery..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cust-landmark" class="form-label">Landmark</label>
+                                <input type="text" id="cust-landmark" class="form-input" placeholder="e.g. Near Kali Mandir">
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-pincode" class="form-label">Pin Code</label>
+                                <input type="text" id="cust-pincode" class="form-input" placeholder="e.g. 825301">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-remarks" class="form-label">Order Remarks / Special Instructions</label>
+                            <textarea id="order-remarks" class="form-input form-textarea" rows="3" placeholder="Any specific instructions (e.g., 'Deliver in the evening', 'Call before arrival')"></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit order-submit-btn"><a class="success" href="./success.html">Complete Order &rarr;</a></button>
+                    </form>
+                </div>
+
+                <div class="order-verification-container">
+                    <h2 class="order-heading">Final Verification</h2>
+                    
+                    <div class="verification-details">
+                        <div class="verification-row">
+                            <span>Total Items</span>
+                            <strong>4 Products</strong>
+                        </div>
+                        <div class="verification-row">
+                            <span>Fulfillment</span>
+                            <strong id="summary-fulfillment">Store Pickup</strong>
+                        </div>
+                        <div class="verification-row">
+                            <span>Payment Method</span>
+                            <strong>ONLINE PAYMENT</strong>
+                        </div>
+                        <div class="verification-row final-total-row">
+                            <span>Amount Payable</span>
+                            <span class="final-price">₹700</span>
+                        </div>
+                    </div>
+                    
+                    <div class="trust-notice">
+                        <p>🔒 By completing this order, your request is instantly sent to our store. Keep your phone handy for confirmation details via WhatsApp, SMS or Call.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-copyright">© 2026 Agarwal General Store. All rights reserved.</p>
+        <div class="footer-payments">
+            <span class="payment-text">100% Secure Digital Payments Accepted:</span><br>
+            <img src="./images/payment-method.webp" alt="UPI, GPay, PhonePe Accepted" class="payment-img">
+        </div>
+    </footer>
+</body>
+
+</html>
